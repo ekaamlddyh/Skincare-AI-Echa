@@ -1,0 +1,11 @@
+# Secret / API credentials
+config.php
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
