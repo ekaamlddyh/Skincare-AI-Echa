@@ -7,7 +7,6 @@ Banyak orang masih bingung dalam menentukan rutinitas skincare yang sesuai denga
 Oleh karena itu, dikembangkan SkinCare AI, sebuah aplikasi berbasis AI yang dirancang untuk membantu pengguna mengevaluasi rutinitas skincare serta mendapatkan feedback dan rekomendasi perawatan kulit pagi dan malam.
 
 Fitur
-
 - Konsultasi seputar skincare dan kandungannya.
 - Profil jenis dan kondisi kulit pengguna.
 - Analisis rutinitas skincare.
@@ -25,16 +24,6 @@ Teknologi yang Digunakan
 
 Pratinjau Situs Web
 
-Tambahkan screenshot aplikasi pada bagian ini:
-
-- Halaman utama SkinCare AI.
-- Profil kulit pengguna.
-- Tampilan konsultasi.
-- Hasil feedback dan rekomendasi AI.
-
-Demo Video
-
-Tambahkan video demonstrasi penggunaan aplikasi, mulai dari pengisian profil kulit, memasukkan pertanyaan, hingga AI memberikan feedback dan rekomendasi.
 
 Penjelasan
 
