@@ -23,7 +23,7 @@ Teknologi yang Digunakan
 - XAMPP
 
 Pratinjau Situs Web
-
+https://github.com/ekaamlddyh/Skincare-AI-Echa/issues/3
 
 Penjelasan
 
