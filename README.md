@@ -1,115 +1,64 @@
-# SkinCare AI — Asisten Feedback dan Rekomendasi Perawatan Kulit
+SkinCare AI — Asisten Feedback dan Rekomendasi Perawatan Kulit
 
-Aplikasi web berbasis AI untuk membantu pengguna mengevaluasi rutinitas skincare dan memperoleh saran perawatan kulit pagi dan malam. Proyek ini dibuat untuk memenuhi tujuan pembelajaran **Integrate Application with AI**.
+Ringkasan
 
-## 1. Fitur Aplikasi
+Banyak orang masih bingung dalam menentukan rutinitas skincare yang sesuai dengan jenis dan kondisi kulit mereka. Selain itu, tidak semua orang mengetahui apakah produk dan urutan skincare yang digunakan sudah tepat.
 
-- **Konsultasi AI:** pengguna dapat bertanya mengenai perawatan kulit, kandungan skincare, dan urutan pemakaian produk.
-- **Profil kulit:** pengguna dapat memasukkan jenis kulit, masalah kulit, sensitivitas, dan kondisi cuaca.
-- **Feedback dari AI:** AI mengevaluasi rutinitas yang diceritakan pengguna, menjelaskan hal yang sudah baik, hal yang perlu diperhatikan, dan saran perbaikannya.
-- **Rekomendasi pagi dan malam:** AI membantu menyusun rutinitas berdasarkan informasi pengguna.
-- **Riwayat percakapan sementara:** percakapan tersedia selama halaman belum dimuat ulang.
+Oleh karena itu, dikembangkan SkinCare AI, sebuah aplikasi berbasis AI yang dirancang untuk membantu pengguna mengevaluasi rutinitas skincare serta mendapatkan feedback dan rekomendasi perawatan kulit pagi dan malam.
 
-## 2. Teknologi yang Digunakan
+Fitur
 
-- HTML dan CSS untuk struktur serta tampilan.
-- JavaScript untuk interaksi chat dan pengiriman data.
-- PHP sebagai backend/API proxy agar API key tidak ditampilkan di browser.
-- OpenRouter API dengan model `openrouter/free`.
-- XAMPP (Apache dan PHP) untuk server lokal.
+- Konsultasi seputar skincare dan kandungannya.
+- Profil jenis dan kondisi kulit pengguna.
+- Analisis rutinitas skincare.
+- Feedback dan rekomendasi perbaikan.
+- Rekomendasi skincare pagi dan malam.
+- Penjelasan urutan penggunaan produk.
+- Riwayat percakapan sementara.
 
-## 3. Manfaat
+Teknologi yang Digunakan
+- HTML dan CSS
+- JavaScript
+- PHP
+- OpenRouter API (openrouter/free)
+- XAMPP
 
-Aplikasi membantu pengguna memahami urutan penggunaan skincare, mengevaluasi rutinitas yang sedang dijalankan, serta memperoleh saran awal berdasarkan jenis dan kondisi kulit. Aplikasi ini merupakan alat bantu informasi, bukan pengganti diagnosis dokter kulit.
+Pratinjau Situs Web
 
-## 4. Workflow / Alur Kerja AI
+Tambahkan screenshot aplikasi pada bagian ini:
 
-1. Pengguna mengisi profil kulit dan menulis pertanyaan atau rutinitas skincare.
-2. JavaScript mengambil pesan, riwayat percakapan, dan profil kulit.
-3. Browser mengirim data ke `api/chat.php` pada server lokal.
-4. PHP menyusun system prompt dan mengirim permintaan ke endpoint OpenRouter Chat Completions.
-5. OpenRouter meneruskan permintaan ke model gratis yang tersedia.
-6. Jawaban AI dikirim kembali oleh PHP dalam format JSON.
-7. JavaScript menampilkan evaluasi dan rekomendasi AI pada halaman chat.
+- Halaman utama SkinCare AI.
+- Profil kulit pengguna.
+- Tampilan konsultasi.
+- Hasil feedback dan rekomendasi AI.
 
-```text
-Pengguna
-   |
-   v
-Website (HTML/CSS/JavaScript)
-   |
-   v
-PHP Backend (api/chat.php)
-   |
-   v
-OpenRouter API (openrouter/free)
-   |
-   v
-Jawaban AI
-   |
-   v
-Ditampilkan di website
-```
+Demo Video
 
-## 5. Cara Menjalankan di Server Lokal
+Tambahkan video demonstrasi penggunaan aplikasi, mulai dari pengisian profil kulit, memasukkan pertanyaan, hingga AI memberikan feedback dan rekomendasi.
 
-### Persiapan
+Penjelasan
 
-- Install XAMPP.
-- Siapkan akun dan API key OpenRouter.
-- Pastikan Apache, PHP cURL, dan ekstensi mbstring aktif.
+Pengguna cukup mengisi profil kulit, seperti jenis kulit, masalah kulit, sensitivitas, dan kondisi cuaca. Setelah itu, pengguna dapat memasukkan pertanyaan atau menceritakan rutinitas skincare yang sedang digunakan.
 
-### Langkah
+AI akan menganalisis informasi tersebut dan memberikan feedback berupa hal yang sudah baik, hal yang perlu diperhatikan, serta rekomendasi perbaikan rutinitas skincare pagi dan malam.
 
-1. Salin folder proyek ke `C:\xampp\htdocs\skincare-ai-openrouter`.
-2. Duplikat `config.example.php`, lalu ubah nama duplikat menjadi `config.php`.
-3. Buka `config.php` dan masukkan API key OpenRouter:
+Konfigurasi API
 
-   ```php
-   <?php
-   define('OPENROUTER_API_KEY', 'MASUKKAN_API_KEY_MILIK_SENDIRI');
-   ```
+Untuk menjalankan aplikasi, pengguna perlu memiliki API key OpenRouter sendiri.
 
-4. Jalankan Apache melalui XAMPP Control Panel.
-5. Buka `http://localhost/skincare-ai-openrouter/`.
-6. Isi profil kulit, lalu kirim pertanyaan untuk menguji integrasi AI.
+Buat API key melalui: https://openrouter.ai/keys
 
-Buat API key melalui: <https://openrouter.ai/keys>
+Salin file "config.example.php" menjadi "config.php", kemudian masukkan API key milik sendiri pada bagian yang tersedia.
 
-## 6. Konfigurasi Keamanan dan Privasi
+Jangan mengunggah file "config.php" yang berisi API key ke GitHub.
 
-- API key disimpan di `config.php` pada sisi server, bukan di JavaScript.
-- **Jangan mengunggah `config.php` ke GitHub.** File tersebut sudah dimasukkan ke `.gitignore`.
-- Jangan menaruh API key langsung di `app.js`, `index.php`, atau README.
-- Proyek ini tidak menggunakan database. Data profil dan percakapan digunakan untuk permintaan saat sesi berjalan dan tidak disimpan ke database.
-- Untuk penggunaan publik, tambahkan HTTPS, pembatasan request, validasi input, dan pengelolaan secret yang sesuai.
 
-## 7. Dokumentasi Foto / Video
+SkinCare AI dibuat sebagai alat bantu informasi dan evaluasi awal dalam perawatan kulit. AI dapat memberikan saran berdasarkan informasi yang diberikan pengguna, tetapi jawabannya tidak selalu sepenuhnya tepat.
 
-Tambahkan bukti implementasi sebelum pengumpulan:
-- Screenshot halaman utama SkinCare AI.
-- Screenshot profil kulit yang sudah diisi.
-- Screenshot pertanyaan yang dikirim pengguna.
-- Screenshot jawaban feedback/evaluasi dari AI.
-- Video singkat yang memperlihatkan proses input sampai jawaban AI muncul.
+Rekomendasi AI bukan pengganti diagnosis maupun konsultasi dengan dokter kulit, terutama untuk masalah kulit yang berat atau berkepanjangan.
 
-Simpan bukti pada folder `docs/` dan tampilkan di bagian ini, misalnya:
+Kulit Sehat Dimulai dari Perawatan yang Tepat, AI Membantu Menemukan Arahnya.
 
-```markdown
-![Halaman utama](docs/halaman-utama.png)
-![Hasil feedback AI](docs/hasil-feedback-ai.png)
-```
+SkinCare AI — Kenali Kulitmu, Temukan Perawatan yang Tepat.
 
-## 8. Batasan
 
-- Model gratis OpenRouter bergantung pada ketersediaan model dan batas penggunaan provider.
-- Jawaban AI dapat keliru atau tidak lengkap.
-- Rekomendasi tidak menggantikan pemeriksaan tenaga medis.
-- Aplikasi dijalankan pada server lokal; bukan layanan hosting publik.
-
-## 9. Pengembang
-
-Nama: [Isi nama]
-NIM: [Isi NIM]
-Kelas: [Isi kelas]
-Mata kuliah: [Isi nama mata kuliah]
