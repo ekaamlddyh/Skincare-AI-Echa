@@ -37,7 +37,7 @@ Untuk menjalankan aplikasi, pengguna perlu memiliki API key OpenRouter sendiri.
 
 Buat API key melalui: https://openrouter.ai/keys
 
-Salin file "config.example.php" menjadi "config.php", kemudian masukkan API key milik sendiri pada bagian yang tersedia.
+Salin file "config.contoh.php" menjadi "config.php", kemudian masukkan API key milik sendiri pada bagian yang tersedia.
 
 Jangan mengunggah file "config.php" yang berisi API key ke GitHub.
 
